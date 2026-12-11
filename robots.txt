@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://qazcontrol.kz/sitemap.xml
